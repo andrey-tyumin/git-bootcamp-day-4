@@ -21,7 +21,7 @@
 все конфликты разрешил в VS Code, решал произвольно.
 
 ```bash
-# ключевые команды
+# git merge feat/perf-tuning
 ```
 
 ![Состояние Merge Editor / CLI на момент конфликта](screenshots/02-merge-conflict.png)
@@ -33,7 +33,7 @@
 Сделал ветку experiment/rebase, не удалось применить коммит f24dda5, разрешал в VS Code, в merge editor -е.
 
 ```bash
-# ключевые команды
+# git rebase experiment/rebase
 ```
 
 ![История после rebase](screenshots/04-rebase-result.png)
